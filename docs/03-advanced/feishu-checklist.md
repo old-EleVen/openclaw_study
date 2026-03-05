@@ -94,14 +94,14 @@ openclaw channels add
 # 选择 Feishu
 # 输入 App ID
 # 输入 App Secret
-```text
+```
 **检查配置**：
 ```bash
 # 查看渠道列表
 openclaw channels list
 
 # 应该看到 feishu 渠道
-```text
+```
 ### 2. 启动网关
 
 ```bash
@@ -112,7 +112,7 @@ openclaw gateway start
 openclaw gateway status
 
 # 应该显示 "running"
-```text
+```
 ### 3. 验证配置
 
 ```bash
@@ -120,7 +120,7 @@ openclaw gateway status
 openclaw channels test feishu
 
 # 应该显示连接成功
-```text
+```
 ---
 
 ## 🧪 测试验证
@@ -153,21 +153,21 @@ openclaw channels test feishu
 按以下顺序检查：
 
 1. **检查权限（最常见问题）**
-   ```text
+   ```
    ✅ im:message
    ✅ im:message:send_as_bot
    ✅ contact:contact.base:readonly ⭐ 必需
    ```
 
 2. **检查事件订阅**
-   ```text
+   ```
    ✅ 已选择"长连接"模式
    ✅ 已添加 im.message.receive_v1
    ✅ 长连接状态"已连接"
    ```
 
 3. **检查应用状态**
-   ```text
+   ```
    ✅ 应用已发布
    ✅ 应用已通过审核
    ✅ 用户在可用范围内

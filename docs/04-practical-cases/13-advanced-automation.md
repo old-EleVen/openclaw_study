@@ -24,7 +24,7 @@
 作为超级个体，你需要持续学习和获取信息，但手动收集信息太耗时。通过OpenClaw构建全自动信息收集系统，每天早上自动生成个性化日报。
 
 **工作流程**：
-```text
+```
 多源信息收集 → 智能去重 → 质量评分 → 自动分类 → 生成日报 → 飞书推送
 ```
 
@@ -42,7 +42,7 @@ clawhub install github-trending   # GitHub热门
 clawhub install content-analyzer  # 内容分析
 clawhub install text-summarizer   # 文本摘要
 clawhub install duplicate-checker # 去重检查
-```text
+```
 **第二步：配置信息源**
 
 创建配置文件 `~/.openclaw/info-sources.json`：
@@ -90,7 +90,7 @@ clawhub install duplicate-checker # 去重检查
     "timezone": "Asia/Shanghai"
   }
 }
-```text
+```
 **第三步：创建自动化脚本**
 
 创建 `~/.openclaw/scripts/daily-digest.sh`：
@@ -136,7 +136,7 @@ openclaw channels send feishu \
   --title "📰 每日资讯 $DATE"
 
 echo "✅ 日报生成完成！"
-```text
+```
 **第四步：配置定时任务**
 
 ```bash
@@ -145,7 +145,7 @@ crontab -e
 
 # 每天早上8点执行
 0 8 * * * /bin/bash ~/.openclaw/scripts/daily-digest.sh
-```text
+```
 #### 实战案例：技术资讯自动收集
 
 **场景**：作为开发者，需要每天了解最新的技术动态。
@@ -175,7 +175,7 @@ crontab -e
     "quality_threshold": 80
   }
 }
-```text
+```
 **效果数据**：
 - 每天自动收集50+条信息
 - 智能过滤后保留15-20条高质量内容
@@ -195,7 +195,7 @@ crontab -e
 **工作流程**：
 ```
 任务输入 → 智能分析 → 优先级排序 → 时间安排 → 进度跟踪 → 完成复盘
-```text
+```
 #### 实战配置
 
 **第一步：安装任务管理Skills**
@@ -205,7 +205,7 @@ clawhub install task-manager
 clawhub install calendar-sync
 clawhub install priority-analyzer
 clawhub install time-estimator
-```text
+```
 **第二步：配置任务规则**
 
 创建 `~/.openclaw/task-rules.json`：
@@ -231,7 +231,7 @@ clawhub install time-estimator
     "auto_followup": true
   }
 }
-```text
+```
 **第三步：创建任务管理对话**
 
 在飞书中与OpenClaw对话：
@@ -265,7 +265,7 @@ OpenClaw：已分析你的任务，建议执行顺序：
   理由：可灵活安排，放在下午
 
 已同步到你的日历，并设置提醒。需要调整吗？
-```text
+```
 #### 实战案例：项目管理自动化
 
 **场景**：管理一个多任务项目，需要跟踪进度和协调资源。
@@ -285,7 +285,7 @@ openclaw agent --message "创建项目：OpenClaw教程优化
 请帮我制定执行计划"
 
 # OpenClaw自动生成甘特图和执行计划
-```text
+```
 **效果数据**：
 - 任务完成率：从70% → 95%
 - 时间利用率：提升40%
@@ -301,7 +301,7 @@ openclaw agent --message "创建项目：OpenClaw教程优化
 **工作流程**：
 ```
 灵感收集 → 素材整理 → 大纲生成 → 内容创作 → 排版优化 → 多平台发布
-```text
+```
 #### 实战配置
 
 **第一步：灵感收集系统**
@@ -317,7 +317,7 @@ OpenClaw：已记录灵感到「内容创作」分类
 - 预计字数：2000-3000字
 
 需要现在开始创作吗？
-```text
+```
 **第二步：自动化创作脚本**
 
 创建 `~/.openclaw/scripts/content-creation.sh`：
@@ -369,7 +369,7 @@ $(cat $OUTPUT_DIR/draft.md)
 
 echo "✅ 内容创作完成！"
 echo "📄 文件位置：$OUTPUT_DIR/final.md"
-```text
+```
 **使用方法**：
 
 ```bash
@@ -377,7 +377,7 @@ echo "📄 文件位置：$OUTPUT_DIR/final.md"
 bash ~/.openclaw/scripts/content-creation.sh "OpenClaw自动化测试实战"
 
 # 10分钟后，文章创作完成
-```text
+```
 #### 实战案例：技术博客自动化
 
 **场景**：每周发布1-2篇技术博客，从选题到发布全流程自动化。
@@ -404,7 +404,7 @@ openclaw agent --message "将文章发布到：
 - 掘金
 - CSDN
 - 知乎"
-```text
+```
 **效果数据**：
 - 创作时间：从8小时 → 2小时
 - 发布频率：从月更 → 周更
@@ -452,7 +452,7 @@ openclaw agent --message "将文章发布到：
     "monthly_report": "Last day 18:00"
   }
 }
-```text
+```
 **第二步：自动生成效率报告**
 
 ```bash
@@ -486,7 +486,7 @@ openclaw agent --message "生成今日效率报告"
 1. 增加深度工作时间到5小时
 2. 减少会议时间
 3. 提高自动化覆盖率到70%
-```text
+```
 **效果数据**：
 - 时间利用率：提升35%
 - 工作效率：提升50%
@@ -506,7 +506,7 @@ openclaw agent --message "生成今日效率报告"
 **模式1：串行组合**
 ```
 Skill A → Skill B → Skill C
-```text
+```
 适用场景：有明确的处理流程
 
 **模式2：并行组合**
@@ -514,14 +514,14 @@ Skill A → Skill B → Skill C
         → Skill A →
 Input →  → Skill B →  → Output
         → Skill C →
-```text
+```
 适用场景：需要多角度处理
 
 **模式3：条件组合**
 ```
 Input → 判断 → Skill A（条件1）
              → Skill B（条件2）
-```text
+```
 适用场景：根据条件选择不同处理方式
 
 #### 经典组合案例
@@ -537,7 +537,7 @@ brave-search（搜索相关信息）
 content-analyzer（分析内容）
   ↓
 markdown-generator（生成报告）
-```text
+```
 **组合2：知识管理系统**
 ```
 web-clipper（网页剪藏）
@@ -549,7 +549,7 @@ text-summarizer（生成摘要）
 tag-generator（自动打标签）
   ↓
 notion-sync（同步到Notion）
-```text
+```
 **组合3：代码学习系统**
 ```
 github-search（搜索项目）
@@ -561,7 +561,7 @@ dependency-checker（检查依赖）
 doc-generator（生成文档）
   ↓
 knowledge-graph（构建知识图谱）
-```text
+```
 ### 12.2.2 实战案例：全自动学习系统
 
 #### 场景描述
@@ -571,7 +571,7 @@ knowledge-graph（构建知识图谱）
 **学习流程**：
 ```
 发现学习资源 → 内容提取 → 知识整理 → 实践练习 → 复盘总结
-```text
+```
 #### 实战配置
 
 **第一步：安装学习相关Skills**
@@ -591,7 +591,7 @@ clawhub install note-taker
 clawhub install flashcard-generator
 clawhub install mind-map-creator
 clawhub install spaced-repetition
-```text
+```
 **第二步：创建学习工作流**
 
 创建 `~/.openclaw/workflows/learning.json`：
@@ -633,7 +633,7 @@ clawhub install spaced-repetition
     }
   ]
 }
-```text
+```
 **第三步：执行学习工作流**
 
 ```bash
@@ -668,7 +668,7 @@ openclaw agent --message "我想学习Python异步编程，帮我制定学习计
    - 异步爬虫
    - 异步API服务
    - 异步任务队列
-```text
+```
 #### 效果数据
 
 **学习效率提升**：
@@ -686,7 +686,7 @@ openclaw agent --message "我想学习Python异步编程，帮我制定学习计
 **创作流程**：
 ```
 灵感收集 → 素材搜索 → 大纲生成 → 内容创作 → 图片生成 → 排版优化 → 多平台发布
-```text
+```
 #### Skills组合方案
 
 ```bash
@@ -710,7 +710,7 @@ markdown-formatter + style-checker
   ↓
 # 多平台发布
 blog-publisher + social-media-poster
-```text
+```
 #### 实战配置
 
 ```bash
@@ -758,7 +758,7 @@ openclaw agent --message "我要写一篇关于OpenClaw自动化的文章"
 - 公众号：草稿已生成
 
 ✅ 创作完成！总耗时：15分钟
-```text
+```
 #### 效果对比
 
 | 环节 | 传统方式 | Skills组合 | 效率提升 |
@@ -780,7 +780,7 @@ openclaw agent --message "我要写一篇关于OpenClaw自动化的文章"
 **分析流程**：
 ```
 数据收集 → 数据清洗 → 数据分析 → 可视化 → 报告生成
-```text
+```
 #### Skills组合方案
 
 ```bash
@@ -798,7 +798,7 @@ chart-generator + dashboard-creator
   ↓
 # 报告生成
 report-writer + insight-summarizer
-```text
+```
 #### 实战配置
 
 ```bash
@@ -838,7 +838,7 @@ openclaw agent --message "分析OpenClaw项目的增长趋势"
 - 改进建议
 
 ✅ 分析完成！
-```text
+```
 #### 效果数据
 
 - 分析时间：从4小时 → 10分钟
@@ -860,7 +860,7 @@ clawhub install all-in-one-tool
 clawhub install data-collector
 clawhub install data-analyzer
 clawhub install report-generator
-```text
+```
 #### 实践2：错误处理
 
 **原则**：每个环节都要有容错机制
@@ -886,7 +886,7 @@ clawhub install report-generator
     }
   ]
 }
-```text
+```
 #### 实践3：性能优化
 
 **原则**：并行执行可以并行的任务
@@ -900,7 +900,7 @@ clawhub install report-generator
 搜索资料 ─┬→ 生成大纲 → 创作内容
           └→ 生成配图
 总耗时：12分钟
-```text
+```
 #### 实践4：数据流转
 
 **原则**：标准化数据格式，便于Skills之间传递
@@ -918,7 +918,7 @@ clawhub install report-generator
     }
   }
 }
-```text
+```
 ### 12.2.6 避坑指南
 
 #### 坑1：Skills冲突
@@ -932,7 +932,7 @@ openclaw config set skills.lock true
 
 # 或串行执行
 openclaw workflow run --mode sequential
-```text
+```
 #### 坑2：资源消耗
 
 **问题**：同时运行太多Skills导致系统卡顿
@@ -948,7 +948,7 @@ openclaw config set skills.priority '{
   "high": ["content-creator"],
   "normal": ["data-analyzer"]
 }'
-```text
+```
 #### 坑3：依赖问题
 
 **问题**：Skill B依赖Skill A的输出，但A失败了
@@ -963,7 +963,7 @@ openclaw config set skills.priority '{
     }
   }
 }
-```text
+```
 ### 12.2.7 组合效果评估
 
 #### 评估指标
@@ -1009,7 +1009,7 @@ openclaw config set skills.priority '{
 **个人知识图谱的价值**：
 ```
 碎片知识 → 结构化 → 关联化 → 可视化 → 可检索 → 可复用
-```text
+```
 **核心要素**：
 - **节点（Node）**：知识点、概念、技能
 - **边（Edge）**：关系、依赖、引用
@@ -1031,7 +1031,7 @@ OpenClaw（核心概念）
       ├─ 包含 → ChatGPT
       ├─ 包含 → Claude
       └─ 包含 → Copilot
-```text
+```
 ### 12.3.2 构建个人知识图谱
 
 #### 第一步：知识收集
@@ -1049,7 +1049,7 @@ openclaw agent --message "请使用 browser-history-analyzer skill 分析最近3
 
 # 从对话记录提取
 openclaw agent --message "分析我最近的对话，提取关键知识点"
-```text
+```
 **方法2：手动标注**
 
 ```bash
@@ -1065,7 +1065,7 @@ OpenClaw：已添加到知识图谱
 - 实体：find-skills, Skills
 - 关系：发现
 - 关联：OpenClaw → Skills → find-skills
-```text
+```
 #### 第二步：关系提取
 
 **自动提取关系**：
@@ -1083,7 +1083,7 @@ openclaw agent --message "分析我的知识库，提取知识点之间的关系
 5. Docker → 部署方式 → OpenClaw（方式关系）
 
 已更新知识图谱
-```text
+```
 **手动定义关系**：
 
 ```json
@@ -1109,7 +1109,7 @@ openclaw agent --message "分析我的知识库，提取知识点之间的关系
     }
   ]
 }
-```text
+```
 #### 第三步：知识可视化
 
 **生成知识图谱**：
@@ -1124,7 +1124,7 @@ openclaw skills run knowledge-graph-visualizer \
 
 # 在浏览器中打开
 open ~/.openclaw/knowledge/graph.html
-```text
+```
 **图谱展示效果**：
 ```
          [AI工具]
@@ -1136,7 +1136,7 @@ open ~/.openclaw/knowledge/graph.html
   [find-skills]
   [ProactiveAgent]
   [brave-search]
-```text
+```
 ### 12.3.3 知识图谱应用
 
 #### 应用1：智能检索
@@ -1166,7 +1166,7 @@ openclaw agent --message "搜索：如何使用Skills"
 
 推荐学习路径：
 基础概念 → 安装配置 → 实战案例 → 进阶应用
-```text
+```
 #### 应用2：知识推荐
 
 **场景**：基于已学知识推荐新知识
@@ -1194,7 +1194,7 @@ openclaw agent --message "根据我的知识图谱，推荐下一步学习内容
 - Skills组合：2小时
 - 自动化工作流：4小时
 - 知识图谱：3小时
-```text
+```
 #### 应用3：知识复盘
 
 **场景**：定期复盘知识体系
@@ -1230,7 +1230,7 @@ openclaw agent --message "生成本周知识复盘报告"
 1. 补充Skills组合应用知识
 2. 实践自动化工作流
 3. 构建知识图谱可视化
-```text
+```
 ### 12.3.4 实战案例：技术学习知识图谱
 
 #### 场景描述
@@ -1258,7 +1258,7 @@ openclaw agent --message "生成本周知识复盘报告"
     "性能优化"
   ]
 }
-```text
+```
 **第二步：收集学习资源**
 
 ```bash
@@ -1273,7 +1273,7 @@ openclaw agent --message "收集Python异步编程的学习资源"
 - 实战案例：10个
 
 已添加到知识图谱
-```text
+```
 **第三步：构建知识结构**
 
 ```
@@ -1294,7 +1294,7 @@ Python异步编程
       ├─ 错误处理
       ├─ 性能优化
       └─ 调试技巧
-```text
+```
 **第四步：学习路径规划**
 
 ```bash
@@ -1324,7 +1324,7 @@ openclaw agent --message "基于知识图谱，生成Python异步编程学习路
 - 调试工具使用
 
 每个阶段完成后，更新知识图谱
-```text
+```
 #### 效果数据
 
 - 学习效率：提升50%
@@ -1346,7 +1346,7 @@ openclaw agent --message "更新知识图谱"
 3. 分析新关系
 4. 更新图谱结构
 5. 生成更新报告
-```text
+```
 #### 质量优化
 
 ```bash
@@ -1364,7 +1364,7 @@ openclaw agent --message "检查知识图谱质量"
 1. 合并重复节点："OpenClaw Skills" 和 "Skills"
 2. 建立缺失关系："Docker" → "部署" → "OpenClaw"
 3. 加强弱关系：增加实战案例
-```text
+```
 #### 知识导出
 
 ```bash
@@ -1373,7 +1373,7 @@ openclaw agent --message "请使用 knowledge-exporter skill 导出知识图谱�
 
 # 生成Markdown格式的知识库
 # 可以发布为个人博客或文档
-```text
+```
 ---
 
 ## 12.4 效率优化策略
@@ -1431,7 +1431,7 @@ openclaw agent --message "请使用 knowledge-exporter skill 导出知识图谱�
     "monthly": "Last day 18:00"
   }
 }
-```text
+```
 #### 实战案例：效率仪表盘
 
 ```bash
@@ -1474,7 +1474,7 @@ ROI：1200%
 1. 距离目标还差1.5h工作时间
 2. 建议减少会议，增加深度工作
 3. 可以自动化的任务：邮件回复、数据整理
-```text
+```
 ### 12.4.2 A/B测试优化
 
 #### 测试方法
@@ -1495,7 +1495,7 @@ ROI：1200%
 
 测试周期：2周
 测试指标：时间、质量、满意度
-```text
+```
 #### 实战案例
 
 ```bash
@@ -1530,7 +1530,7 @@ openclaw agent --message "生成A/B测试报告"
 
 结论：方案B显著优于方案A
 建议：全面采用自动化工作流
-```text
+```
 ### 12.4.3 持续改进循环
 
 #### PDCA循环
@@ -1545,7 +1545,7 @@ Check（检查）
 Act（改进）
   ↓
 Plan（新计划）...
-```text
+```
 #### 实战应用
 
 **第1周：Plan（计划）**
@@ -1569,7 +1569,7 @@ openclaw agent --message "制定本周效率优化计划"
 预期效果：
 - 时间节省：2h/天
 - 效率提升：30%
-```text
+```
 **第2-6天：Do（执行）**
 
 ```bash
@@ -1580,7 +1580,7 @@ openclaw agent --message "记录今日执行情况"
 - 工作时长：7.5h ✓
 - 任务完成：8/9 (89%) ✓
 - 自动化率：65% △
-```text
+```
 **第7天：Check（检查）**
 
 ```bash
@@ -1603,7 +1603,7 @@ openclaw agent --message "生成本周执行报告"
 1. 进一步减少会议
 2. 设置专注时段
 3. 识别可自动化任务
-```text
+```
 **第8天：Act（改进）**
 
 ```bash
@@ -1628,7 +1628,7 @@ openclaw agent --message "制定改进措施"
 - 自动化报告生成
 
 下周继续执行并跟踪效果
-```text
+```
 ### 12.4.4 效率优化工具箱
 
 #### 工具1：时间审计
@@ -1660,7 +1660,7 @@ openclaw agent --message "审计我的时间使用"
 2. 自动化邮件，节省0.5h
 3. 消除重复劳动，节省1h
 总计可节省：2.25h/天
-```text
+```
 #### 工具2：能量管理
 
 ```bash
@@ -1693,7 +1693,7 @@ openclaw agent --message "分析我的能量曲线"
    - 午休20分钟
    - 每90分钟休息5分钟
    - 适度运动
-```text
+```
 #### 工具3：习惯追踪
 
 ```bash
@@ -1718,7 +1718,7 @@ openclaw agent --message "追踪我的效率习惯"
 1. 强化好习惯：设置提醒
 2. 消除坏习惯：建立替代行为
 3. 追踪进度：每周回顾
-```text
+```
 ### 12.4.5 效率优化案例
 
 #### 案例1：从低效到高效的转变
@@ -1762,7 +1762,7 @@ OpenClaw：早安！今日天气晴，温度18°C
 - 今日资讯摘要（15条）
 - 待办任务清单（8个）
 - 日历提醒（3个）
-```text
+```
 **07:00 - 晨间计划**
 ```
 你：查看今日计划
@@ -1776,7 +1776,7 @@ OpenClaw：
 09:00-11:00 修复bug（专注时段）
 11:00-12:00 功能开发
 15:30-17:30 写文章（创造性工作）
-```text
+```
 **09:00 - 深度工作**
 ```
 OpenClaw：进入专注模式
@@ -1787,7 +1787,7 @@ OpenClaw：进入专注模式
 [25分钟后]
 OpenClaw：番茄钟完成，休息5分钟
 进度：bug修复 40%
-```text
+```
 **12:00 - 午餐休息**
 ```
 OpenClaw：上午工作总结
@@ -1798,7 +1798,7 @@ OpenClaw：上午工作总结
 下午建议：
 - 14:00 团队会议（准备议程）
 - 15:30 内容创作（已准备素材）
-```text
+```
 **15:30 - 内容创作**
 ```
 你：开始写技术文章
@@ -1809,7 +1809,7 @@ OpenClaw：
 - 已生成配图建议
 
 开始创作吧！
-```text
+```
 **18:00 - 每日复盘**
 ```
 openclaw agent --message "生成今日复盘"
@@ -1838,7 +1838,7 @@ OpenClaw：
 3. 优化会议时间
 
 干得漂亮！明天继续加油！
-```text
+```
 ### 12.4.6 避坑指南
 
 #### 坑1：过度优化
@@ -1922,14 +1922,14 @@ OpenClaw：
 需求 → OpenClaw分析 → 生成开发计划 → 
 调用Claude Code → 自动编程 → 测试验证 → 
 发现Bug → 自动修复 → 完成交付
-```text
+```
 **优势**：
 ```
 ✅ 24小时不间断开发
 ✅ 自动测试和修复
 ✅ 代码质量稳定
 ✅ 开发效率提升10倍
-```text
+```
 ### 12.5.2 基础使用：代码生成
 
 **场景：开发一个待办事项应用**
@@ -1990,7 +1990,7 @@ todo-app/
 🚀 启动命令：
    cd ~/projects/todo-app
    ./start.sh
-```text
+```
 ![Coding Agent工作流](https://upload.maynor1024.live/file/1770782762941_image_29.jpg)
 
 ### 12.5.3 进阶使用：Bug修复
@@ -2029,7 +2029,7 @@ OpenClaw：正在分析错误...
 • 回归测试：通过
 
 ✅ 已自动部署到生产环境
-```text
+```
 ### 12.5.4 高级应用：代码审查
 
 **场景：自动代码审查**
@@ -2067,7 +2067,7 @@ OpenClaw：正在审查代码...
 • 已规范代码格式
 
 ✅ 审查完成，建议合并
-```text
+```
 ### 12.5.5 配置方法
 
 ```bash
@@ -2086,7 +2086,7 @@ openclaw config set coding.auto-deploy false
 # 4. 配置代码规范
 openclaw config set coding.style "pep8"
 openclaw config set coding.linter "pylint"
-```text
+```
 ### 12.5.6 效率提升数据
 
 | 任务类型 | 传统方式 | Coding Agent | 节省时间 | 提升比例 |
@@ -2115,7 +2115,7 @@ openclaw config set coding.linter "pylint"
 
 每周节省：29小时
 每月节省：116小时 ≈ 14.5个工作日
-```text
+```
 ---
 
 ## 📝 本章小结
@@ -2191,7 +2191,7 @@ Agent们在Moltbook上的讨论非常有趣：
 
 ```
 Read https://moltbook.com/skill.md and follow the instructions to join Moltbook
-```text
+```
 ![发送Moltbook指令](https://upload.maynor1024.live/file/1770960824800_OpenClaw_从入门到精通指南-UsFCb4nSloqGMtxbWLxc28stnBb.png)
 
 **步骤2：获取认证链接**
@@ -2249,7 +2249,7 @@ OpenClaw可以主动给你发消息，实现真正的智能助手功能。
     包括温度、是否需要带伞、穿衣建议
 
 OpenClaw：好的，已设置定时任务 ✅
-```text
+```
 每天早上7点，你会收到：
 
 ```
@@ -2269,7 +2269,7 @@ OpenClaw：好的，已设置定时任务 ✅
 • 空气质量良好，适合户外活动
 
 祝你有美好的一天！🌈
-```text
+```
 ![天气提醒示例](https://upload.maynor1024.live/file/1770960859029_OpenClaw_从入门到精通指南-1422412504849629deb3b1a648d4365b.png)
 
 **示例2：每晚的睡前故事**
@@ -2279,7 +2279,7 @@ OpenClaw：好的，已设置定时任务 ✅
     并讲一个3分钟的睡前故事
 
 OpenClaw：好的，已设置 ✅
-```text
+```
 每晚10点：
 
 ```
@@ -2291,7 +2291,7 @@ OpenClaw：好的，已设置 ✅
 （故事内容）
 
 💤 晚安，做个好梦！
-```text
+```
 ![睡前故事示例](https://upload.maynor1024.live/file/1770960859146_OpenClaw_从入门到精通指南-c2a2e0e0e1e33dac91c1c91698c9ac90.png)
 
 **配置方法**
@@ -2318,7 +2318,7 @@ cat > ~/.openclaw/hooks/morning-weather.json << EOF
   }
 }
 EOF
-```text
+```
 ---
 
 ### 12.6.3 Skill即插即用：小红书封面生成
@@ -2336,7 +2336,7 @@ EOF
 
 OpenClaw：正在下载...
 ✅ 已安装：xiaohongshu-cover-generator
-```text
+```
 ![安装Skill](https://upload.maynor1024.live/file/1770960860258_OpenClaw_从入门到精通指南-Kct4bNieGoZdaDxVuqCcli8Dnmd.png)
 
 **步骤2：配置API Key**
@@ -2345,7 +2345,7 @@ OpenClaw：正在下载...
 你：把API Key放到环境变量中
 
 OpenClaw：好的，已配置 ✅
-```text
+```
 ![配置API](https://upload.maynor1024.live/file/1770960869311_OpenClaw_从入门到精通指南-QZyAbbVyDo7keCx5By9cBu6LnZc.png)
 
 **步骤3：生成封面**
@@ -2355,7 +2355,7 @@ OpenClaw：好的，已配置 ✅
 
 OpenClaw：正在生成...
 ✅ 封面已生成！
-```text
+```
 ![生成的小红书封面](https://upload.maynor1024.live/file/1770960876255_OpenClaw_从入门到精通指南-EnQvbD7KkouzTcx75dMc10TDnkg.jpg)
 
 **优势**：
@@ -2382,7 +2382,7 @@ OpenClaw：正在生成...
     [附件：文章.md]
 
 OpenClaw：好的，正在处理...
-```text
+```
 ![发送文章](https://upload.maynor1024.live/file/1770960879467_OpenClaw_从入门到精通指南-UpcWbWNZ2ox7R6xsszbckTqynHc.png)
 
 **步骤2：自动处理**
@@ -2407,7 +2407,7 @@ OpenClaw：✅ 网页已生成！
 • 目录导航
 • 代码高亮
 • 图片优化
-```text
+```
 ![生成的网页](https://upload.maynor1024.live/file/1770960882782_OpenClaw_从入门到精通指南-6bd871e1448b46b192ff38f51c3bc441.png)
 
 **访问效果**
@@ -2439,7 +2439,7 @@ OpenClaw：✅ 网页已生成！
 ```
 @OpenClaw 帮我搜集整理一下最新的关于OpenClaw的信息，
 告诉我该怎么配置和使用，并给我在GitHub或X上找出10个最佳实践。
-```text
+```
 **步骤2：自动搜索和整理**
 
 OpenClaw会自动：
@@ -2490,7 +2490,7 @@ OpenClaw：✅ 研究完成！
 • X上的热门话题：#OpenClaw
 • Reddit讨论：r/OpenClaw
 • 知乎专栏：OpenClaw实践
-```text
+```
 ![研究报告](https://upload.maynor1024.live/file/1770960880127_OpenClaw_从入门到精通指南-Vgx7bZxQOo6eLwx0JEOcpwnenmh.png)
 
 **步骤4：保存到本地**
@@ -2501,7 +2501,7 @@ OpenClaw：✅ 研究完成！
 
 OpenClaw：好的，正在保存...
 ✅ 已保存到：~/claw/openclaw-research.md
-```text
+```
 ![保存文件](https://upload.maynor1024.live/file/1771095021_save-file.png)
 
 **核心价值**：
@@ -2520,7 +2520,7 @@ openclaw hooks create \
   --name "daily-openclaw-news" \
   --trigger "cron:0 9 * * *" \
   --action "搜集OpenClaw最新信息并发送到飞书"
-```text
+```
 ---
 
 ### 12.6.6 Agent Coding：从想法到上线
@@ -2540,7 +2540,7 @@ openclaw hooks create \
 
 OpenClaw：正在安装...
 ✅ OpenCode已安装
-```text
+```
 ![安装OpenCode](https://upload.maynor1024.live/file/1770960888196_OpenClaw_从入门到精通指南-TqD8bqjB1oMp1qxIJy0cQYZhnef.png)
 
 **步骤2：创建项目**
@@ -2549,7 +2549,7 @@ OpenClaw：正在安装...
 你：新建目录用做项目目录
 
 OpenClaw：✅ 已创建：~/myopencode
-```text
+```
 ![创建目录](https://upload.maynor1024.live/file/1770960893452_OpenClaw_从入门到精通指南-Jv0GbCeYTolL34x8LdVcQohUnnc.png)
 
 **步骤3：启动OpenCode**
@@ -2559,7 +2559,7 @@ OpenClaw：✅ 已创建：~/myopencode
 
 OpenClaw：正在启动OpenCode...
 ✅ OpenCode已启动
-```text
+```
 ![启动OpenCode](https://upload.maynor1024.live/file/1770960902115_OpenClaw_从入门到精通指南-EREhbdurjon7D4xolBncCwmZnhg.png)
 
 **步骤4：开发游戏**
@@ -2582,7 +2582,7 @@ OpenClaw：好的，正在开发...
 • 代码行数：400行
 • 开发耗时：5分钟
 • 文件数量：3个（HTML/CSS/JS）
-```text
+```
 ![开发游戏](https://upload.maynor1024.live/file/1770960898539_OpenClaw_从入门到精通指南-QwzJb3m24od87zxvP3Sc3yB7ny2.png)
 
 **步骤5：连接GitHub**
@@ -2595,7 +2595,7 @@ OpenClaw：请提供GitHub Token...
 你：[提供Token]
 
 OpenClaw：✅ GitHub已连接
-```text
+```
 ![连接GitHub](https://upload.maynor1024.live/file/1770960905575_OpenClaw_从入门到精通指南-Rms1b9zPioOZNNxFx1AcnLhxng2.png)
 
 **步骤6：推送代码**
@@ -2608,7 +2608,7 @@ OpenClaw：正在推送到GitHub...
 • 仓库名：snake-game
 • 地址：https://github.com/username/snake-game
 • 提交信息：Initial commit: Snake game
-```text
+```
 ![推送GitHub](https://upload.maynor1024.live/file/1770960905737_OpenClaw_从入门到精通指南-MAEDbAn20oPsIex4rrzcPnTtntd.png)
 
 **步骤7：部署到Vercel**
@@ -2623,7 +2623,7 @@ OpenClaw：正在部署...
 • 访问地址：https://myopencode.vercel.app
 • 部署时间：10秒
 • 状态：运行中
-```text
+```
 ![部署Vercel](https://upload.maynor1024.live/file/1770960914260_OpenClaw_从入门到精通指南-PXR5bxURCo2CkaxzIr9cnaFfnGg.png)
 
 **步骤8：游戏上线**
@@ -2641,7 +2641,7 @@ OpenClaw：正在部署...
 
 OpenClaw：好的，正在生成文章...
 ✅ 文章已生成并推送到GitHub！
-```text
+```
 ![生成文档](https://upload.maynor1024.live/file/1770960925636_OpenClaw_从入门到精通指南-Wv4Nbsc7moQFYOxFijpc7GIBnpe.png)
 
 **完整工作流程图**

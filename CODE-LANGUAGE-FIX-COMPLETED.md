@@ -143,49 +143,49 @@ bash scripts/check-format.sh
 
 ```markdown
 # Bash 命令
-```bash
+```
 openclaw --version
 ```
 
 # JSON 配置
-```json
+```
 {
   "key": "value"
 }
 ```
 
 # YAML 配置
-```yaml
+```
 key: value
 ```
 
 # 输出示例
-```text
+```
 Output: Hello World
 ```
 
 # Python 代码
-```python
+```
 def hello():
     print("Hello")
 ```
 
 # JavaScript 代码
-```javascript
+```
 const hello = () => {
   console.log("Hello");
 };
 ```
 
 # TypeScript 代码
-```typescript
+```
 interface User {
   name: string;
 }
 ```
 
 # Markdown 文档
-```markdown
+```
 # Title
 Content
 ```

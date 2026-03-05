@@ -184,7 +184,7 @@ openclaw conversation import conversation.json
 
 ### A.2.1 文件搜索
 
-```bash
+```
 # 搜索文件（按名称）
 "帮我找一下名为'报告.pdf'的文件"
 
@@ -206,7 +206,7 @@ openclaw conversation import conversation.json
 
 ### A.2.2 文件处理
 
-```bash
+```
 # 读取文件
 "帮我读一下这个文件：~/Documents/report.pdf"
 
@@ -228,7 +228,7 @@ openclaw conversation import conversation.json
 
 ### A.2.3 文件整理
 
-```bash
+```
 # 批量重命名
 "帮我把这个文件夹里的所有文件，按照'日期-文件名'的格式重命名"
 
@@ -254,7 +254,7 @@ openclaw conversation import conversation.json
 
 ### A.3.1 应用程序控制
 
-```bash
+```
 # 打开应用
 "帮我打开Chrome"
 "帮我打开微信"
@@ -274,7 +274,7 @@ openclaw conversation import conversation.json
 
 ### A.3.2 系统信息
 
-```bash
+```
 # 查看系统信息
 "帮我看一下系统信息"
 
@@ -296,7 +296,7 @@ openclaw conversation import conversation.json
 
 ### A.3.3 截图与录屏
 
-```bash
+```
 # 截取全屏
 "帮我截个全屏"
 
@@ -322,7 +322,7 @@ openclaw conversation import conversation.json
 
 ### A.4.1 Skills安装
 
-```bash
+```
 # 列出可用Skills
 openclaw skills list
 
@@ -348,7 +348,7 @@ clawhub install ./my-skill/
 
 ### A.4.2 Skills管理
 
-```bash
+```
 # 查看已安装Skills
 openclaw skills list --installed
 
@@ -373,7 +373,7 @@ openclaw skills disable peekaboo
 
 ### A.4.3 Skills配置
 
-```bash
+```
 # 查看Skills配置
 openclaw skills config peekaboo
 
@@ -396,7 +396,7 @@ openclaw skills config peekaboo --import peekaboo-config.json
 
 ### A.5.1 模型管理
 
-```bash
+```
 # 列出可用模型
 openclaw models list
 
@@ -424,7 +424,7 @@ openclaw models stats
 
 ### A.5.2 插件管理
 
-```bash
+```
 # 列出插件
 openclaw plugins list
 
@@ -447,7 +447,7 @@ openclaw plugins info <id>
 
 ### A.5.3 卸载命令
 
-```bash
+```
 # 官方推荐卸载方式
 openclaw uninstall
 
@@ -469,7 +469,7 @@ openclaw uninstall --dry-run
 
 ### A.5.4 日志管理
 
-```bash
+```
 # 查看日志
 openclaw logs
 
@@ -491,7 +491,7 @@ openclaw logs export > logs.txt
 
 ### A.5.5 性能优化
 
-```bash
+```
 # 清理缓存
 openclaw cache clear
 
@@ -513,7 +513,7 @@ openclaw diagnose
 
 ### A.5.4 备份与恢复
 
-```bash
+```
 # 备份配置
 openclaw backup create
 
@@ -537,7 +537,8 @@ openclaw backup auto --disable
 
 ### 场景1：初次安装后的配置
 
-```bash
+```
+```
 # 1. 配置API Key
 openclaw config set model.apiKey "sk-xxx"
 
@@ -556,7 +557,7 @@ openclaw agent --message "你好"
 
 ### 场景2：切换模型
 
-```bash
+```
 # 1. 查看可用模型
 openclaw models list
 
@@ -572,7 +573,7 @@ openclaw agent --message "测试"
 
 ### 场景3：安装新Skills
 
-```bash
+```
 # 1. 搜索Skills
 openclaw skills search "截图"
 
@@ -591,7 +592,7 @@ openclaw gateway restart
 
 ### 场景4：性能优化
 
-```bash
+```
 # 1. 清理对话历史
 openclaw conversation clean --keep 20
 
@@ -610,7 +611,7 @@ openclaw health check
 
 ### 场景5：故障排查
 
-```bash
+```
 # 1. 查看运行状态
 openclaw status
 
@@ -631,7 +632,7 @@ openclaw diagnose
 
 ## 🔧 配置文件路径
 
-```bash
+```
 # 主配置文件
 ~/.openclaw/openclaw.json
 
@@ -657,7 +658,7 @@ openclaw diagnose
 
 ### 技巧1：使用别名
 
-```bash
+```
 # 在 ~/.zshrc 或 ~/.bashrc 中添加
 alias oc="openclaw"
 alias ocg="openclaw gateway"
@@ -673,7 +674,7 @@ ocs list
 
 ### 技巧2：使用管道
 
-```bash
+```
 # 从文件读取内容发送
 cat report.txt | openclaw agent --message
 
@@ -686,7 +687,7 @@ cat input.txt | openclaw agent --message | tee output.txt
 
 ### 技巧3：使用环境变量
 
-```bash
+```
 # 设置环境变量
 export OPENCLAW_API_KEY="sk-xxx"
 export OPENCLAW_MODEL="claude-sonnet-4"
@@ -697,7 +698,7 @@ openclaw start
 
 ### 技巧4：批量操作
 
-```bash
+```
 # 批量安装Skills
 for skill in peekaboo feishu telegram; do
   clawhub install $skill

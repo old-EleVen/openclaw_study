@@ -166,13 +166,13 @@ API_KEY = os.getenv("NEXTAI_API_KEY", "")
 
 ### 设置 API Key
 
-```bash
+```
 export NEXTAI_API_KEY="your-api-key-here"
 ```
 
 或在 `~/.openclaw/openclaw.json` 中配置：
 
-```json
+```
 {
   "skills": {
     "bananapro-image-gen": {

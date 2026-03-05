@@ -21,7 +21,7 @@
 **工具**：Gemini图像生成、Banana Pro、Midjourney、Stable Diffusion
 
 **痛点**：
-```text
+```
 ❌ 手机无法使用：专业绘图工具只有网页版
 ❌ 切换麻烦：需要在多个工具间切换
 ❌ 修改困难：每次修改都要重新上传
@@ -30,7 +30,7 @@
 ```
 
 **目标**：
-```text
+```
 ✅ 手机随时画图
 ✅ 统一入口操作
 ✅ 语音修改图片
@@ -77,12 +77,12 @@ cp -r my-awesome-skills/.claude/skills/bananapro-image-gen ~/.openclaw/skills/
 # 安装依赖
 cd ~/.openclaw/skills/bananapro-image-gen
 pip3 install -r requirements.txt
-```text
+```
 **方式2：使用npx命令安装**
 
 ```bash
 npx skills add https://github.com/xianyu110/my-awesome-skills --skill bananapro-image-gen
-```text
+```
 **验证安装：**
 
 ```bash
@@ -95,14 +95,14 @@ ls ~/.openclaw/skills/bananapro-image-gen
 # scripts/generate_image.py - 生成脚本
 # test.sh - 测试脚本
 # test_chapters.sh - 章节测试脚本
-```text
+```
 **配置API 密钥：**
 
 编辑OpenClaw 配置文件：
 
 ```bash
 nano ~/.openclaw/openclaw.json
-```text
+```
 添加以下配置：
 
 ```json
@@ -115,7 +115,7 @@ nano ~/.openclaw/openclaw.json
     }
   }
 }
-```text
+```
 **获取API 密钥：**
 1. 访问中转API服务商（推荐使用支持Gemini的中转服务）
 2. 注册账号并充值（建议先充值10-20元测试）
@@ -167,7 +167,7 @@ OpenClaw：好的，正在使用Gemini生成...
 
 已保存到：本地图片库
 已同步到：飞书相册
-```text
+```
 ![Banana绘画示例 - AI生成的艺术作品](https://upload.maynor1024.live/file/1770176324389_image_29.jpg)
 
 **语音修改图片**：
@@ -198,7 +198,7 @@ OpenClaw：好的，正在修改...
 • 调整了姿态更有气势
 
 满意吗？如果还需要调整，继续告诉我~
-```text
+```
 ![语音修改后的绘画 - 实时调整画面细节](https://upload.maynor1024.live/file/1770176332471_image_30.jpg)
 
 ### 14.1.4 实战案例：生成教程章节总结图
@@ -217,7 +217,7 @@ OpenClaw：好的，正在修改...
 # 使用提供的测试脚本
 cd ~/.openclaw/skills/bananapro-image-gen
 bash test_chapters.sh
-```text
+```
 **脚本会自动生成4张示例图片：**
 
 **示例1：第1章总结（OpenAI格式）**
@@ -252,7 +252,7 @@ ChatGPT Plus: 140元/月
 省钱70%！
 
 用手写字体，添加箭头、框图、下划线等手绘元素
-```text
+```
 生成结果：
 - 文件名：`test_output/chapters/chapter1_summary.png`
 - 分辨率：1K
@@ -289,7 +289,7 @@ ChatGPT Plus: 140元/月
 用户消息 → Gateway → OpenClaw Core → Skills → 返回结果
 
 用手写字体，添加框图、箭头、图标等手绘元素
-```text
+```
 生成结果：
 - 文件名：`test_output/chapters/architecture.png`
 - 分辨率：2K（高清）
@@ -322,7 +322,7 @@ API配置：
 • 中转API：一个地址访问300+模型
 
 用手写字体，添加对比表格、箭头、图标
-```text
+```
 **示例4：第3章人设配置**
 
 提示词：
@@ -355,7 +355,7 @@ USER.md：你的信息和偏好
 配置后：懂你的伙伴
 
 用手写字体，添加文件夹图标、箭头、对比框
-```text
+```
 **效果数据：**
 
 | 指标 | 手动绘制 | AI生成 | 提升 |
@@ -379,7 +379,7 @@ USER.md：你的信息和偏好
 • 多次尝试：可能需要生成2-3次选最好的
 • 人工审核：生成后需要检查内容准确性
 • 格式调整：可能需要微调尺寸和格式
-```text
+```
 **命令行批量生成：**
 
 如果你需要为整本教程生成配图，可以创建批量脚本：
@@ -412,7 +412,7 @@ for chapter in "${chapters[@]}"; do
 done
 
 echo "🎉 所有章节配图生成完成！"
-```text
+```
 **查看生成的图片：**
 
 ```bash
@@ -427,7 +427,7 @@ ls -lh test_output/chapters/
 
 # 在macOS上打开查看
 open test_output/chapters/
-```text
+```
 ### 14.1.5 更多AI绘画Skills推荐
 
 根据ClawHub技能市场，以下是推荐的AI绘画相关Skills：
@@ -442,7 +442,7 @@ npx clawhub@latest install fal-ai
 • 视频生成
 • 音频生成
 • 支持多种模型
-```text
+```
 **2. nvidia-image-gen - NVIDIA FLUX模型**
 ```bash
 # 安装
@@ -452,7 +452,7 @@ npx clawhub@latest install nvidia-image-gen
 • 使用NVIDIA FLUX模型
 • 高质量图像生成
 • 支持图像编辑
-```text
+```
 **3. pollinations - 多模态生成**
 ```bash
 # 安装
@@ -463,7 +463,7 @@ npx clawhub@latest install pollinations
 • 图像生成
 • 视频生成
 • 完全免费
-```text
+```
 **4. venice-ai - 图像视频一体化**
 ```bash
 # 安装
@@ -473,7 +473,7 @@ npx clawhub@latest install venice-ai
 • 图像生成、编辑、放大
 • 从图像创建视频
 • 多种风格支持
-```text
+```
 **5. recraft - 专业设计工具**
 ```bash
 # 安装
@@ -484,7 +484,7 @@ npx clawhub@latest install recraft
 • 矢量化
 • 图像放大
 • 背景替换
-```text
+```
 ### 14.1.6 批量生成配图实战
 
 ```
@@ -519,7 +519,7 @@ OpenClaw：好的，正在处理...
 • 3D渲染风格
 
 需要尝试其他风格吗？
-```text
+```
 **批量风格转换**：
 
 ```
@@ -563,7 +563,7 @@ OpenClaw：好的，正在批量处理...
 • 失败：0张
 • 总耗时：4分32秒
 • 平均每张：27秒
-```text
+```
 ### 14.1.5 配置方法
 
 ```bash
@@ -587,7 +587,7 @@ openclaw config set image.parallel-tasks 3
 # 5. 配置提示词优化
 openclaw config set image.prompt-enhance true
 openclaw config set image.prompt-language "en"
-```text
+```
 ### 14.1.6 效率提升数据
 
 **使用前后对比**：
@@ -608,7 +608,7 @@ openclaw config set image.prompt-language "en"
 • 使用后：20张 × 0.5分钟 = 10分钟
 • 每周节省：90分钟
 • 每月节省：360分钟 ≈ 6小时
-```text
+```
 ---
 
 ## 14.2 视频脚本生成
@@ -625,14 +625,14 @@ openclaw config set image.prompt-language "en"
 ❌ 脚本耗时：写脚本要几小时
 ❌ 结构混乱：不知道怎么组织内容
 ❌ 缺少亮点：内容平淡无奇
-```text
+```
 **目标**：
 ```
 ✅ 快速生成脚本
 ✅ 结构清晰完整
 ✅ 内容有吸引力
 ✅ 批量生产内容
-```text
+```
 ### 14.2.2 短视频脚本生成
 
 **场景：生成抖音短视频脚本**
@@ -721,7 +721,7 @@ OpenClaw：好的，正在生成...
 
 📝 文案已保存
 🎬 脚本已导出为PDF
-```text
+```
 ### 14.2.3 长视频脚本生成
 
 **场景：生成B站长视频脚本**
@@ -892,7 +892,7 @@ OpenClaw：好的，正在生成...
 📝 文案已保存
 🎬 脚本已导出为Word文档
 📊 已生成分镜头脚本
-```text
+```
 ### 14.2.4 批量生成系列脚本
 
 **场景：生成系列视频脚本**
@@ -1032,7 +1032,7 @@ OpenClaw：好的，正在规划...
 • 素材准备清单
 
 需要我生成某一期的详细脚本吗？
-```text
+```
 ### 14.2.5 更多视频创作Skills推荐
 
 根据ClawHub技能市场，以下是推荐的视频创作相关Skills：
@@ -1046,7 +1046,7 @@ npx clawhub@latest install video-agent
 • 使用HeyGen API生成AI头像视频
 • 支持多种语言
 • 专业级视频质量
-```text
+```
 **2. sora-video-gen - OpenAI Sora**
 ```bash
 # 安装
@@ -1056,7 +1056,7 @@ npx clawhub@latest install sora-video-gen
 • 使用OpenAI Sora API
 • 文本生成视频
 • 高质量视频输出
-```text
+```
 **3. veo3-video-gen - Google Veo**
 ```bash
 # 安装
@@ -1066,7 +1066,7 @@ npx clawhub@latest install veo3-video-gen
 • 使用Google Veo 3.x
 • 生成和拼接短视频
 • 支持多种风格
-```text
+```
 **4. tube-cog - YouTube内容创作**
 ```bash
 # 安装
@@ -1076,7 +1076,7 @@ npx clawhub@latest install tube-cog
 • YouTube内容创作
 • 由CellCog提供支持
 • 完整视频制作流程
-```text
+```
 **5. video-cog - 长篇视频制作**
 ```bash
 # 安装
@@ -1086,7 +1086,7 @@ npx clawhub@latest install video-cog
 • 长篇AI视频制作
 • 多智能体协作
 • 专业级视频输出
-```text
+```
 **6. youtube-title-generator - 标题生成**
 ```bash
 # 安装
@@ -1096,7 +1096,7 @@ npx clawhub@latest install youtube-title-generator
 • 生成吸引人的YouTube标题
 • 基于内容分析
 • 提高点击率
-```text
+```
 ### 14.2.6 配置方法
 
 ```bash
@@ -1111,7 +1111,7 @@ openclaw config set script.add-hooks true
 # 3. 配置批量生成
 openclaw config set script.batch-mode true
 openclaw config set script.series-planning true
-```text
+```
 ### 14.2.6 效率提升数据
 
 | 任务类型 | 使用前 | 使用后 | 节省时间 | 提升比例 |
@@ -1137,14 +1137,14 @@ openclaw config set script.series-planning true
 ❌ 术语不统一：专业术语翻译混乱
 ❌ 格式丢失：翻译后格式乱了
 ❌ 效率低下：一段一段复制粘贴
-```text
+```
 **目标**：
 ```
 ✅ 准确翻译
 ✅ 术语统一
 ✅ 保持格式
 ✅ 批量处理
-```text
+```
 ### 14.3.2 文档翻译
 
 **场景：翻译技术文档**
@@ -1208,7 +1208,7 @@ personal settings and other functions...
 • 术语对照表.xlsx
 
 需要我发送给美国团队吗？
-```text
+```
 ### 14.3.3 实时对话翻译
 
 **场景：跨国会议实时翻译**
@@ -1260,7 +1260,7 @@ Regarding the timeline, we plan to complete the first phase next month...
 • 完整翻译记录已保存
 • 术语库已更新
 • 会议纪要已生成（中英双语）
-```text
+```
 ### 14.3.4 批量翻译
 
 **场景：批量翻译产品文档**
@@ -1326,7 +1326,7 @@ OpenClaw：好的，正在批量翻译...
 
 📦 下载链接：
 • 产品文档_多语言版.zip
-```text
+```
 ### 14.3.5 更多翻译Skills推荐
 
 根据ClawHub技能市场，以下是推荐的翻译相关Skills：
@@ -1341,7 +1341,7 @@ npx clawhub@latest install translator
 • 实时翻译
 • 文档翻译
 • 术语库管理
-```text
+```
 **2. straker-verify - 专业翻译**
 ```bash
 # 安装
@@ -1351,7 +1351,7 @@ npx clawhub@latest install straker-verify
 • 专业AI驱动翻译
 • 可选人工审核
 • 高质量保证
-```text
+```
 **3. japanese-translation-and-tutor - 日英翻译**
 ```bash
 # 安装
@@ -1361,7 +1361,7 @@ npx clawhub@latest install japanese-translation-and-tutor
 • 日英双向翻译
 • 日语学习辅导
 • 文化背景解释
-```text
+```
 **4. lyric-translator - 歌词翻译**
 ```bash
 # 安装
@@ -1371,7 +1371,7 @@ npx clawhub@latest install lyric-translator
 • 将印尼歌曲歌词翻译成英语
 • 保持韵律和意境
 • 自然流畅的翻译
-```text
+```
 **5. tamil-whatsapp - 泰米尔语处理**
 ```bash
 # 安装
@@ -1381,7 +1381,7 @@ npx clawhub@latest install tamil-whatsapp
 • 处理WhatsApp上的泰米尔语消息
 • 音译支持
 • 实时翻译
-```text
+```
 **6. language-learning - 语言学习助手**
 ```bash
 # 安装
@@ -1391,7 +1391,7 @@ npx clawhub@latest install language-learning
 • AI语言导师
 • 学习任何语言
 • 个性化学习计划
-```text
+```
 ### 14.3.6 配置方法
 
 ```bash
@@ -1411,7 +1411,7 @@ openclaw config set translate.parallel-tasks 3
 # 4. 配置格式保留
 openclaw config set translate.keep-format true
 openclaw config set translate.keep-links true
-```text
+```
 ### 14.3.6 效率提升数据
 
 | 任务类型 | 使用前 | 使用后 | 节省时间 | 提升比例 |
@@ -1437,14 +1437,14 @@ openclaw config set translate.keep-links true
 ❌ 图表制作繁琐：一个一个调整
 ❌ 报告撰写累：每周都要写
 ❌ 重复劳动多：每次都是相同流程
-```text
+```
 **目标**：
 ```
 ✅ 自动清洗数据
 ✅ 快速生成图表
 ✅ 自动生成报告
 ✅ 一键完成分析
-```text
+```
 ### 14.4.2 数据清洗
 
 **场景：清洗销售数据**
@@ -1507,7 +1507,7 @@ OpenClaw：好的，正在分析数据...
 • 使用前：85%
 • 使用后：98%
 • 提升：+13%
-```text
+```
 ### 14.4.3 数据可视化
 
 **场景：生成销售分析图表**
@@ -1576,7 +1576,7 @@ OpenClaw：好的，正在分析...
 • 重点开发西部市场
 • 优化产品结构
 • 建立客户分级管理体系
-```text
+```
 ### 14.4.4 自动生成报告
 
 **场景：生成周报**
@@ -1690,7 +1690,7 @@ OpenClaw：好的，正在生成...
 To: 销售团队全体成员
 Subject: 【销售周报】2026-02-03 至 2026-02-09
 Attachment: 销售周报.pdf
-```text
+```
 ### 14.4.5 更多数据分析Skills推荐
 
 根据ClawHub技能市场，以下是推荐的数据分析相关Skills：
@@ -1705,7 +1705,7 @@ npx clawhub@latest install data-analyst
 • 报告生成
 • SQL查询
 • 电子表格分析
-```text
+```
 **2. senior-data-scientist - 高级数据科学**
 ```bash
 # 安装
@@ -1716,7 +1716,7 @@ npx clawhub@latest install senior-data-scientist
 • 机器学习模型
 • 统计分析
 • 预测建模
-```text
+```
 **3. senior-data-engineer - 数据工程**
 ```bash
 # 安装
@@ -1727,7 +1727,7 @@ npx clawhub@latest install senior-data-engineer
 • ETL流程设计
 • 数据仓库管理
 • 性能优化
-```text
+```
 **4. csv-pipeline - CSV数据处理**
 ```bash
 # 安装
@@ -1738,7 +1738,7 @@ npx clawhub@latest install csv-pipeline
 • 数据转换
 • 数据分析
 • 报告生成
-```text
+```
 **5. duckdb-en - DuckDB分析**
 ```bash
 # 安装
@@ -1749,7 +1749,7 @@ npx clawhub@latest install duckdb-en
 • SQL分析
 • 数据处理
 • 高性能查询
-```text
+```
 **6. google-analytics-api - GA4分析**
 ```bash
 # 安装
@@ -1760,7 +1760,7 @@ npx clawhub@latest install google-analytics-api
 • 托管认证
 • 数据查询
 • 报告生成
-```text
+```
 **7. supabase - 数据库操作**
 ```bash
 # 安装
@@ -1771,7 +1771,7 @@ npx clawhub@latest install supabase
 • 数据库操作
 • 向量搜索
 • 存储管理
-```text
+```
 **8. excel - Excel处理**
 ```bash
 # 安装
@@ -1782,7 +1782,7 @@ npx clawhub@latest install excel
 • 格式化
 • 公式计算
 • 数据分析
-```text
+```
 **9. data-lineage-tracker - 数据血缘追踪**
 ```bash
 # 安装
@@ -1792,7 +1792,7 @@ npx clawhub@latest install data-lineage-tracker
 • 跟踪数据来源
 • 转换记录
 • 数据质量监控
-```text
+```
 ### 14.4.6 配置方法
 
 ```bash
@@ -1812,7 +1812,7 @@ openclaw schedule add "weekly-report" \
 # 4. 配置数据源
 openclaw config set data.source "sales_system"
 openclaw config set data.auto-sync true
-```text
+```
 ### 14.4.6 效率提升数据
 
 | 任务类型 | 使用前 | 使用后 | 节省时间 | 提升比例 |
@@ -1838,7 +1838,7 @@ openclaw config set data.auto-sync true
 
 每周节省：635分钟 ≈ 10.6小时
 每月节省：42.4小时 ≈ 5.3个工作日
-```text
+```
 ### 14.5.3 进阶使用：多轮深度讨论
 
 **场景：AI时代的一人公司战略规划**
@@ -1856,7 +1856,7 @@ openclaw config set data.auto-sync true
     - 凯文·凯利（科技思想家）
     
     讨论轮次：3轮
-```text
+```
 **完整讨论过程**（由于篇幅限制，这里展示核心要点）：
 
 **第1轮：问题本质探讨**
@@ -1899,7 +1899,7 @@ openclaw config set data.auto-sync true
    • AI自动化：90%重复工作
    • 流程优化：标准化服务
    • 工具矩阵：OpenClaw + 专业AI
-```text
+```
 ![多Agent深度讨论 - 不同视角的思维碰撞](https://upload.maynor1024.live/file/1770782774452_image_31.jpg)
 
 ### 14.5.4 配置方法
@@ -1931,7 +1931,7 @@ openclaw config set multi-agent.rules '{
   "max-participants": 10,
   "auto-summary": true
 }'
-```text
+```
 ### 14.5.5 使用技巧
 
 **技巧1：选择合适的专家**
@@ -1945,7 +1945,7 @@ openclaw config set multi-agent.rules '{
 • 相同领域的专家
 • 重复的视角
 • 无关的背景
-```text
+```
 **技巧2：设计好的问题**
 ```
 ✅ 好的问题：
@@ -1957,7 +1957,7 @@ openclaw config set multi-agent.rules '{
 • 封闭性：只有是非答案
 • 模糊性：没有明确目标
 • 简单性：不需要讨论
-```text
+```
 **技巧3：控制讨论节奏**
 ```
 建议轮次：
@@ -1969,7 +1969,7 @@ openclaw config set multi-agent.rules '{
 • 快速讨论：5分钟
 • 常规讨论：10分钟
 • 深度讨论：15-20分钟
-```text
+```
 ### 14.5.6 应用场景
 
 **场景1：战略规划**
@@ -2022,7 +2022,7 @@ openclaw config set multi-agent.rules '{
 • 客观理性：减少主观偏见
 
 质量提升：+40%
-```text
+```
 **成本效益分析**：
 ```
 传统方式：
@@ -2037,7 +2037,7 @@ openclaw config set multi-agent.rules '{
 • 总成本：$5
 
 ROI：($5,500 - $5) / $5 = 109,900%
-```text
+```
 ### 14.5.8 注意事项
 
 **1. AI的局限性**
@@ -2047,7 +2047,7 @@ ROI：($5,500 - $5) / $5 = 109,900%
 • 复杂决策需要人工审核
 • 关键决策需要多方验证
 • 法律合规需要专业咨询
-```text
+```
 **2. 讨论质量控制**
 ```
 ✅ 提升质量：
@@ -2056,7 +2056,7 @@ ROI：($5,500 - $5) / $5 = 109,900%
 • 设计好的问题
 • 引导讨论方向
 • 及时总结归纳
-```text
+```
 **3. 成本控制**
 ```
 💰 节省成本：
@@ -2064,7 +2064,7 @@ ROI：($5,500 - $5) / $5 = 109,900%
 • 控制讨论轮次
 • 避免重复讨论
 • 复用讨论结果
-```text
+```
 ### 14.5.9 最佳实践
 
 **实践1：定期头脑风暴**
@@ -2073,7 +2073,7 @@ ROI：($5,500 - $5) / $5 = 109,900%
 openclaw schedule add "weekly-strategy" \
   --time "Mon 10:00" \
   --prompt "组织战略讨论会，回顾上周，规划本周"
-```text
+```
 **实践2：重大决策前讨论**
 ```
 重大决策前，先进行多Agent讨论：
@@ -2081,7 +2081,7 @@ openclaw schedule add "weekly-strategy" \
 • 分析利弊得失
 • 评估风险机会
 • 制定行动方案
-```text
+```
 **实践3：讨论结果归档**
 ```bash
 # 自动归档讨论结果
@@ -2093,7 +2093,7 @@ openclaw config set brainstorm.mindmap true
 
 # 自动同步到知识库
 openclaw config set brainstorm.sync-to "notion,feishu"
-```text
+```
 ### 14.5.10 总结
 
 多Agent头脑风暴是OpenClaw最具创意的功能之一：
@@ -2105,7 +2105,7 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 ✅ 高效决策：快速达成共识
 ✅ 完整记录：自动生成文档
 ✅ 成本低廉：远低于真人专家
-```text
+```
 **使用建议**：
 ```
 1. 选择合适的专家角色
@@ -2113,7 +2113,7 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 3. 控制讨论轮次和时间
 4. 及时总结和归档
 5. 结合人工判断
-```text
+```
 通过多Agent头脑风暴，你可以：
 - 在30分钟内完成传统需要8小时的讨论
 - 获得5-10个专家的多元视角
@@ -2148,7 +2148,7 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 ✅ 提升创作效率
 ✅ 激发创意灵感
 ✅ 批量生产内容
-```text
+```
 **2. 多场景适用**
 ```
 ✅ 内容创作
@@ -2156,21 +2156,21 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 ✅ 跨国协作
 ✅ 数据分析
 ✅ 战略决策
-```text
+```
 **3. 智能化处理**
 ```
 ✅ AI优化提示词
 ✅ 自动格式保留
 ✅ 智能质量检查
 ✅ 批量自动处理
-```text
+```
 **4. 成本效益显著**
 ```
 ✅ 节省人力成本
 ✅ 提升产出质量
 ✅ 缩短制作周期
 ✅ 降低试错成本
-```text
+```
 ### 成功关键
 
 1. **选对工具**：根据需求选择合适的Skills
@@ -2200,7 +2200,7 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 ✅ 问题解决：复杂问题分析
 ✅ 创意生成：营销方案策划
 ✅ 决策支持：重大决策讨论
-```text
+```
 **优势**：
 ```
 ✅ 多视角分析：避免思维盲区
@@ -2208,7 +2208,7 @@ openclaw config set brainstorm.sync-to "notion,feishu"
 ✅ 完整记录：自动生成会议纪要
 ✅ 成本低廉：无需真人专家
 ✅ 可重复执行：多次迭代优化
-```text
+```
 ### 14.5.2 基础使用：简单头脑风暴
 
 **场景：产品命名讨论**
@@ -2369,7 +2369,7 @@ Logo设计方向：
 • 行动计划.xlsx
 
 已推送到飞书 ✅
-```text
+```
 ![多Agent协作示例 - 团队式问题解决](https://upload.maynor1024.live/file/1770782773075_image_30.jpg)
 
 ---
@@ -2421,7 +2421,7 @@ npx clawhub@latest install supabase
 npx clawhub@latest install excel
 
 # 多Agent头脑风暴（内置功能，无需安装）
-```text
+```
 ### 分场景安装建议
 
 **场景1：内容创作者**
@@ -2429,33 +2429,33 @@ npx clawhub@latest install excel
 npx clawhub@latest install fal-ai
 npx clawhub@latest install video-agent
 npx clawhub@latest install translator
-```text
+```
 **场景2：视频UP主**
 ```bash
 npx clawhub@latest install video-agent
 npx clawhub@latest install tube-cog
 npx clawhub@latest install youtube-title-generator
-```text
+```
 **场景3：跨国团队**
 ```bash
 npx clawhub@latest install translator
 npx clawhub@latest install straker-verify
 npx clawhub@latest install language-learning
-```text
+```
 **场景4：数据分析师**
 ```bash
 npx clawhub@latest install data-analyst
 npx clawhub@latest install csv-pipeline
 npx clawhub@latest install excel
 npx clawhub@latest install google-analytics-api
-```text
+```
 **场景5：创业者/管理者**
 ```bash
 npx clawhub@latest install fal-ai
 npx clawhub@latest install video-agent
 npx clawhub@latest install translator
 npx clawhub@latest install data-analyst
-```text
+```
 ### 配置优先级
 
 **必装Skills（优先级：⭐⭐⭐⭐⭐）**
@@ -2488,7 +2488,7 @@ npx clawhub@latest install data-analyst
 ✅ 复用生成结果
 ✅ 设置Token限制
 ✅ 选择合适的分辨率/质量
-```text
+```
 ### 常见问题
 
 **Q1：Skills 安装失败怎么办？**
@@ -2501,7 +2501,7 @@ npm config set registry https://registry.npmmirror.com
 
 # 重试安装
 npx clawhub@latest install <skill-name>
-```text
+```
 **Q2：Skills加载失败怎么办？**
 ```bash
 # 查看Skills列表
@@ -2512,7 +2512,7 @@ openclaw skills check
 
 # 重启OpenClaw
 openclaw restart
-```text
+```
 **Q3：API调用失败怎么办？**
 ```bash
 # 检查API配置
@@ -2523,7 +2523,7 @@ openclaw api test
 
 # 查看错误日志
 openclaw logs --tail 50
-```text
+```
 **Q4：如何更新Skills？**
 ```bash
 # 更新单个Skill
@@ -2534,7 +2534,7 @@ npx clawhub@latest update --all
 
 # 查看可更新的Skills
 npx clawhub@latest list --outdated
-```text
+```
 ### 最佳实践
 
 **1. 渐进式安装**
@@ -2543,7 +2543,7 @@ npx clawhub@latest list --outdated
 第2周：根据需求添加专业Skills
 第3周：优化配置，提升效率
 第4周：建立自动化工作流
-```text
+```
 **2. 定期维护**
 ```bash
 # 每周检查更新
@@ -2554,7 +2554,7 @@ openclaw skills check
 
 # 每季度备份配置
 openclaw backup create
-```text
+```
 **3. 性能优化**
 ```bash
 # 只加载需要的Skills
@@ -2565,7 +2565,7 @@ openclaw config set skills.max-concurrent 3
 
 # 启用缓存
 openclaw config set skills.cache.enabled true
-```text
+```
 ### 进阶技巧
 
 **技巧1：创建Skills组合**
@@ -2586,7 +2586,7 @@ EOF
 openclaw alias create "画图" "使用fal-ai生成图片"
 openclaw alias create "翻译" "使用translator翻译"
 openclaw alias create "分析" "使用data-analyst分析数据"
-```text
+```
 **技巧3：批量操作**
 ```bash
 # 批量生成图片
